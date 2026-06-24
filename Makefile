@@ -1,22 +1,21 @@
 .PHONY: setup serve build lint lint-check
 
 setup:
-	python3 -m venv venv
-	. venv/bin/activate && pip install --upgrade pip && pip install -e .
+	uv sync
 	npm install
 
 serve:
-	. venv/bin/activate && mkdocs serve
+	uv run mkdocs serve
 
 build:
-	. venv/bin/activate && mkdocs build
+	uv run mkdocs build
 
 lint:
-	[ -d venv ] && . venv/bin/activate; mkdocs build --strict
+	uv run mkdocs build --strict
 	npx ls-lint
 	npx markdownlint --fix "docs/**/*.md"
 
 lint-check:
-	[ -d venv ] && . venv/bin/activate; mkdocs build --strict
+	uv run mkdocs build --strict
 	npx ls-lint
 	npx markdownlint "docs/**/*.md"
