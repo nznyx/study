@@ -16,6 +16,8 @@
 
 Когда ядер много: [потоки и процессы](process-vs-thread.md), OpenMP
 
+[IPC](ipc/index.md) · [Закон Амдала](laws/amdahls-law.md) · [Примеры](examples/work-with-threads.md)
+
 Когда много машин: кластера машин (hadoop)
 
 ## Ссылки
