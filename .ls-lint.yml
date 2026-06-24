@@ -6,6 +6,7 @@ ls:
 ignore:
   - node_modules
   - venv
+  - .venv
   - site
   - .github
   - .git

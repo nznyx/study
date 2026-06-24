@@ -13,3 +13,11 @@ dependencies = [
     "mkdocs-material>=9.7,<10.0",
     "mkdocs-minify-plugin>=0.8,<1.0"
 ]
+
+[tool.setuptools.packages.find]
+include = ["study_notes*"]
+
+[tool.uv]
+
+[dependency-groups]
+dev = []
